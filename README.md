@@ -5,6 +5,10 @@ correct target. Then you share a link. Each participant clicks once and only the
 You get a heatmap, the actual number of responses, the median time and the success rate. ClickQuest
 also writes feedback text based on where people missed, and you can export the results as an image.
 
+**[Try the invoice challenge](https://rfaturriza-clickquest.fly.dev)** · [Contribute](CONTRIBUTING.md)
+
+[![An invoice screen asks where you would click to export the invoice.](docs/preview.png)](https://rfaturriza-clickquest.fly.dev)
+
 It runs on Next.js and TypeScript. It needs no paid APIs, accounts or credentials. By default it
 stores everything on the local disk.
 
