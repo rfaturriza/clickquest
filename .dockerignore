@@ -1,0 +1,7 @@
+.git
+.data
+.env*
+.next
+node_modules
+test-results
+.vercel
